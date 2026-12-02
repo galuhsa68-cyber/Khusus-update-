@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/simpanan",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/simpanan/",
+      "destination": "/index.html"
+    }
+  ]
+}
